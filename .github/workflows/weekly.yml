@@ -3,10 +3,16 @@ name: Découvertes hebdomadaires
 on:
   schedule:
     - cron: "17 6 * * 1"   # chaque lundi à 06:17 UTC
-  workflow_dispatch:        # permet aussi un lancement manuel
+  workflow_dispatch:
+    inputs:
+      annoncer:
+        description: "Créer l'annonce même s'il n'y a rien de nouveau"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   decouvertes:
@@ -32,9 +38,25 @@ jobs:
         run: python src/build_site.py
 
       - name: Enregistrer les changements
+        id: save
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content docs
-          git diff --cached --quiet || git commit -m "chore: découvertes de la semaine"
-          git push
+          if git diff --cached --quiet; then
+            echo "committed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "chore: découvertes de la semaine"
+            git push
+            echo "committed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Annoncer les découvertes
+        if: steps.save.outputs.committed == 'true' || github.event.inputs.annoncer == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python src/announce.py > announce.md
+          head -n 1 announce.md | sed 's/^# //' > title.txt
+          tail -n +3 announce.md > body.md
+          gh issue create --title "$(cat title.txt)" --body-file body.md
