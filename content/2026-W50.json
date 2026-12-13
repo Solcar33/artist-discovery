@@ -3,208 +3,190 @@
   "date": "2026-12-13",
   "decouvertes": [
     {
-      "nom": "DOPE",
+      "nom": "Wailing Trees",
       "favoris": [
-        "Slipknot",
-        "Korn"
+        "Naâman",
+        "Jahneration"
       ],
       "deezer": {
-        "fans": 82730,
-        "url": "https://www.deezer.com/artist/3087"
+        "fans": 4620,
+        "url": "https://www.deezer.com/artist/6025210"
       },
       "album": {
-        "nom": "Life",
-        "url": "https://www.deezer.com/album/1208653",
-        "fans": 7396
+        "nom": "Insert Sun",
+        "url": "https://www.deezer.com/album/782469691",
+        "fans": 39
       },
       "liens": {
-        "allmusic": [
-          "https://www.allmusic.com/artist/mn0000158018"
-        ],
-        "bandsintown": [
-          "https://www.bandsintown.com/a/860"
-        ],
-        "BBC Music page": [
-          "https://www.bbc.co.uk/music/artists/c48ff56b-0a0e-453c-be56-741d47c33056"
+        "bandcamp": [
+          "https://wailingtrees.bandcamp.com/"
         ],
         "discogs": [
-          "https://www.discogs.com/artist/289644"
+          "https://www.discogs.com/artist/5315195"
         ],
         "free streaming": [
-          "https://open.spotify.com/artist/7fWgqc4HJi3pcHhK8hKg2p",
-          "https://www.deezer.com/artist/3087"
-        ],
-        "IMDb": [
-          "https://www.imdb.com/name/nm2896641/"
-        ],
-        "last.fm": [
-          "https://www.last.fm/music/Dope"
-        ],
-        "lyrics": [
-          "http://muzikum.eu/en/122-4268/dope/lyrics.html"
-        ],
-        "myspace": [
-          "https://myspace.com/dope"
+          "https://open.spotify.com/artist/1em5QUywT3ncS5KI3M8SxQ"
         ],
         "official homepage": [
-          "http://dopearmy.com/"
-        ],
-        "other databases": [
-          "https://d-nb.info/gnd/10335261-2",
-          "https://musicmoz.org/Bands_and_Artists/D/Dope/",
-          "https://rateyourmusic.com/artist/dope",
-          "https://www.musik-sammler.de/artist/dope-3/",
-          "https://www.spirit-of-metal.com/en/band/Dope",
-          "https://www.whosampled.com/Dope/"
-        ],
-        "purchase for download": [
-          "https://play.google.com/store/music/artist?id=Ag2sixg2a27nbicckqqixc5oo2u",
-          "https://itunes.apple.com/us/artist/id465019"
-        ],
-        "secondhandsongs": [
-          "https://secondhandsongs.com/artist/12738"
-        ],
-        "setlistfm": [
-          "https://www.setlist.fm/setlists/dope-13d69925.html"
+          "http://www.wailingtrees.com/intro"
         ],
         "social network": [
-          "https://twitter.com/edseldope",
-          "https://www.facebook.com/Dopetheband",
-          "https://www.instagram.com/dopetheband/"
+          "https://twitter.com/wailingtrees",
+          "https://www.facebook.com/WailingTrees",
+          "https://www.instagram.com/wailingtrees/"
         ],
         "songkick": [
-          "https://www.songkick.com/artists/491693"
-        ],
-        "streaming": [
-          "https://tidal.com/artist/841"
-        ],
-        "wikidata": [
-          "https://www.wikidata.org/wiki/Q764483"
+          "https://www.songkick.com/artists/5881109"
         ],
         "youtube": [
-          "https://www.youtube.com/channel/UCOMNRUap-kCih5nzgyLYUpw/featured"
+          "https://www.youtube.com/channel/UCI1TjjFo9DxZQjMiz13v-Tw"
         ]
       },
       "genres": [
-        "industrial metal",
-        "nu metal",
-        "alternative metal",
-        "heavy metal",
-        "industrial rock"
+        "reggae"
       ],
-      "wikipedia": {
-        "texte": "Dope est un groupe de metal industriel américain, originaire de Villa Park, dans l'Illinois, puis basé à New York. Formé en 1997, le groupe rencontre un assez grand succès surtout à la fin des années 1990 et au début de 2000.",
-        "url": "https://fr.wikipedia.org/wiki/Dope_(groupe)",
-        "langue": "fr"
-      }
-    },
-    {
-      "nom": "Atomic Spliff",
-      "favoris": [
-        "Jahneration",
-        "Dub Inc",
-        "Danakil"
-      ],
-      "deezer": {
-        "fans": 4852,
-        "url": "https://www.deezer.com/artist/5796819"
-      },
-      "album": {
-        "nom": "Robomuffin",
-        "url": "https://www.deezer.com/album/15656540",
-        "fans": 2028
-      },
-      "liens": {
-        "bandsintown": [
-          "https://www.bandsintown.com/a/11795919"
-        ],
-        "discogs": [
-          "https://www.discogs.com/artist/6149831"
-        ],
-        "free streaming": [
-          "http://groovesharks.org/artist/Atomic%20Spliff",
-          "https://open.spotify.com/artist/5BsYLvkf6dJTpfwXAcin0i",
-          "https://www.deezer.com/artist/5796819"
-        ],
-        "official homepage": [
-          "http://atomicspliff.be/"
-        ],
-        "purchase for download": [
-          "https://itunes.apple.com/be/artist/id979964360"
-        ],
-        "setlistfm": [
-          "https://www.setlist.fm/setlists/atomic-spliff-6bc0faf6.html"
-        ],
-        "social network": [
-          "https://twitter.com/atomicspliff",
-          "https://www.facebook.com/AtomicSpliff",
-          "https://www.instagram.com/atomicspliff/"
-        ],
-        "songkick": [
-          "https://www.songkick.com/artists/8497738"
-        ],
-        "soundcloud": [
-          "https://soundcloud.com/atomic-spliff"
-        ],
-        "youtube": [
-          "https://www.youtube.com/channel/UCOOXE_w74H04u7LIHZx854A"
-        ]
-      },
-      "genres": [],
       "wikipedia": null
     },
     {
-      "nom": "Jaqee",
+      "nom": "Gentleman's Dub Club",
       "favoris": [
-        "Patrice"
+        "Flox",
+        "Dub FX"
       ],
       "deezer": {
-        "fans": 8524,
-        "url": "https://www.deezer.com/artist/134688"
+        "fans": 10252,
+        "url": "https://www.deezer.com/artist/403601"
       },
       "album": {
-        "nom": "Land of the Free",
-        "url": "https://www.deezer.com/album/62352022",
-        "fans": 747
+        "nom": "FOURtyFOUR",
+        "url": "https://www.deezer.com/album/6930555",
+        "fans": 1251
+      },
+      "liens": {
+        "bandcamp": [
+          "https://gentlemansdubclub.bandcamp.com/"
+        ],
+        "discogs": [
+          "https://www.discogs.com/artist/2515192"
+        ],
+        "free streaming": [
+          "https://open.spotify.com/artist/6AGZSUNP6AVZ2BTxUsbJsr",
+          "https://www.deezer.com/artist/403601"
+        ],
+        "myspace": [
+          "https://myspace.com/gentlemansdubclub"
+        ],
+        "official homepage": [
+          "http://www.gentlemansdubclub.com/"
+        ],
+        "purchase for download": [
+          "https://itunes.apple.com/gb/artist/id314865156",
+          "https://open.qobuz.com/artist/2461239",
+          "https://www.beatport.com/artist/gentlemans-dub-club/251513"
+        ],
+        "social network": [
+          "https://twitter.com/gentlemansdub",
+          "https://www.facebook.com/gentlemansdubclub"
+        ],
+        "songkick": [
+          "https://www.songkick.com/artists/889783"
+        ],
+        "soundcloud": [
+          "https://soundcloud.com/gentlemans-dub-club"
+        ],
+        "streaming": [
+          "https://music.apple.com/gb/artist/314865156",
+          "https://open.qobuz.com/artist/2461239",
+          "https://tidal.com/artist/4497005"
+        ],
+        "VIAF": [
+          "http://viaf.org/viaf/153144782958865405415"
+        ],
+        "wikidata": [
+          "https://www.wikidata.org/wiki/Q5533705"
+        ],
+        "youtube": [
+          "https://www.youtube.com/channel/UCXDd00j3jrvYUq0MoIokafQ"
+        ]
+      },
+      "genres": [
+        "dub",
+        "reggae",
+        "2 tone",
+        "dubstep",
+        "ska"
+      ],
+      "wikipedia": {
+        "texte": "Gentleman's Dub Club are a British dub band, originating from Leeds, Yorkshire.",
+        "url": "https://en.wikipedia.org/wiki/Gentleman's_Dub_Club",
+        "langue": "en"
+      }
+    },
+    {
+      "nom": "Rita Marley",
+      "favoris": [
+        "Bob Marley & The Wailers",
+        "Steel Pulse",
+        "Third World"
+      ],
+      "deezer": {
+        "fans": 26585,
+        "url": "https://www.deezer.com/artist/93255"
+      },
+      "album": {
+        "nom": "One Draw",
+        "url": "https://www.deezer.com/album/11660012",
+        "fans": 668
       },
       "liens": {
         "allmusic": [
-          "https://www.allmusic.com/artist/mn0001420408"
-        ],
-        "bandcamp": [
-          "https://jaqeeofficial.bandcamp.com/"
+          "https://www.allmusic.com/artist/mn0000173988"
         ],
         "discogs": [
-          "https://www.discogs.com/artist/1080929"
+          "https://www.discogs.com/artist/148344"
+        ],
+        "free streaming": [
+          "https://open.spotify.com/artist/13Kn0OI9oXhBDXClb1hGy3",
+          "https://www.deezer.com/artist/93255"
+        ],
+        "IMDb": [
+          "https://www.imdb.com/name/nm0549138/"
+        ],
+        "myspace": [
+          "https://myspace.com/ritamarley"
         ],
         "official homepage": [
-          "http://www.jaqee.com/"
+          "http://www.ritamarleyfoundation.org/"
         ],
         "other databases": [
-          "https://d-nb.info/gnd/139985980"
+          "http://id.loc.gov/authorities/names/n93040136",
+          "https://catalogue.bnf.fr/ark:/12148/cb12497270d",
+          "https://d-nb.info/gnd/129294438",
+          "https://rateyourmusic.com/artist/rita_marley",
+          "https://www.musik-sammler.de/artist/rita-marley/",
+          "https://www.worldcat.org/identities/lccn-n93040136"
         ],
-        "social network": [
-          "https://twitter.com/jaqeemusic",
-          "https://www.facebook.com/JAQEE.Official.PAGE",
-          "https://www.instagram.com/jaqeeofficial/"
+        "secondhandsongs": [
+          "https://secondhandsongs.com/artist/2406"
         ],
         "songkick": [
-          "https://www.songkick.com/artists/446977"
+          "https://www.songkick.com/artists/237647"
+        ],
+        "streaming": [
+          "https://music.apple.com/gb/artist/2549346",
+          "https://tidal.com/artist/31899"
         ],
         "VIAF": [
-          "http://viaf.org/viaf/103305071"
+          "http://viaf.org/viaf/49328410"
         ],
         "wikidata": [
-          "https://www.wikidata.org/wiki/Q3162261"
-        ],
-        "youtube": [
-          "https://www.youtube.com/channel/UCPUmYspDDnhDRTFJ04uKCrQ"
+          "https://www.wikidata.org/wiki/Q450423"
         ]
       },
       "genres": [],
       "wikipedia": {
-        "texte": "Jaqueline Nakiri Nalubale, plus connue sous son nom de scène Jaqee, est une chanteuse suédoise d'origine ougandaise. Elle revendique son statut d'artiste inclassable, sa musique se situant au carrefour de la soul, du reggae, de l'electro et de la world music. Son dernier album \"Fly High\" est sorti en 2017.",
-        "url": "https://fr.wikipedia.org/wiki/Jaqee",
+        "texte": "Alpharita Constantia Anderson, connue sous le surnom de Rita Marley, est une musicienne et \nproductrice jamaïcaine, née le 25 juillet 1946 à Santiago de Cuba.",
+        "url": "https://fr.wikipedia.org/wiki/Rita_Marley",
         "langue": "fr"
       }
     }
