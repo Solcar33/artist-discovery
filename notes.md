@@ -187,3 +187,16 @@
 - **Ensuite :** maintenance (versions des actions GitHub), crédits Wikipedia en bas des pages, puis phase 6 (IA) après le 7 décembre.
 - **Rappels :** un workflow vert ne prouve pas que le résultat est bon : toujours vérifier le contenu. Le profil est un instantané de mes écoutes (à ré-exporter tous les quelques mois). Branche `master`. Ne jamais coller de clé ou de profil dans un chat, une note ou un commit.
 - **Incident Last.fm (depuis le 2 décembre) :** l'API renvoie « Erreur 33 : Pro Required » pour artist.getinfo et artist.getsimilar, alors que le code 33 n'est pas dans la liste officielle des erreurs. Décision à prendre : payer Pro, migrer vers Deezer + MusicBrainz, ou pause. Le site reste en ligne (semaines 47 à 49) ; le workflow échoue sans rien écraser.
+### 2026-12-13 Étape B1 Client Deezer
+- **Ce que j'ai fait :** Créé src/deezer.py : recherche d'un artiste, artistes associés et albums apprécié, avec une pause et reprise en cas de quota dépassé.
+- **Pourquoi :** L'API Last.fm demande maintenant un abonnement pro. L'API publique de Deezer remplace les artistes proches et les albums, sans clés.
+- **Commande ou code clé :** `max(albums, key=lambda a: a.get("fans", 0))`
+- **Ce que j'ai appris :** Une API peut changer ses règles : un message d'erreur lisible a permis de le comprendre. Deezer renvoie les erreurs dans le JSON avec un statut 200. Les albumes arrivent triés par date, pas par popularité.
+- **Question restante :** Comment vérifier que mes 50 favoris sont bien reconnus par Deezer ?
+
+### 2026-12-13 Étape B2 Candidat avec Deezer
+- **Ce que j'ai fait :** R2écrit recommand.py : pour chaque favori, recherche Deezer puis artistes associés, score selon la position dans la liste et pondéré par mes écoutes. Ajouté check_favoris.py pour repérer les homonymes.
+- **Pourquoi :** Last.fm demande un abonnement pro. Deezer ne donne pas de score mais un ordre, qu'on convertit en note.
+- **Commande ou code clé :** `scores[candidat] += (total - rang) / total * nb`
+- **Ce que j'ai appris :** enumerate donne la position d'un élément. Chercher par un nom peut tomber sur uyn homonyme, il faut vérifier. Capturer plusieurs types d'erreurs dans un seul except.
+- **Question restante :** Comment traiter les favoris que Deezer ne reconnait pas exactement ?
