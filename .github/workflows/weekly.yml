@@ -30,7 +30,6 @@ jobs:
 
       - name: Générer les découvertes de la semaine
         env:
-          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
           SPOTIFY_PROFILE_B64: ${{ secrets.SPOTIFY_PROFILE_B64 }}
         run: python src/fiche.py
 

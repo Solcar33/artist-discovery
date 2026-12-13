@@ -200,3 +200,17 @@
 - **Commande ou code clé :** `scores[candidat] += (total - rang) / total * nb`
 - **Ce que j'ai appris :** enumerate donne la position d'un élément. Chercher par un nom peut tomber sur uyn homonyme, il faut vérifier. Capturer plusieurs types d'erreurs dans un seul except.
 - **Question restante :** Comment traiter les favoris que Deezer ne reconnait pas exactement ?
+
+### 2026-12-13 Étape B3 Fiche avec Deezer et MusicBrainz
+- **Ce que j'ai fait :** Ajouté get_artist_details dans musicbrainz.py (liens et genres en appel). Réécrit fiche.py : fans et lien Deezer, album Deezer, genres et liens MusicBrainzs, présentation Wikipédia. Plus auncun appel à Last.fm.
+- **Pourquoi :** last fm demande  un abonnement pro. Deezer et MusicBrainz sont gratuits. Un seul appel MusicBrainz pour les liens et les genres respect la limite d'ine requête par seconde.
+- **Commande ou code clé :** `details = details or{}`
+- **Ce que j'ai appris :** Les artistes peu connus ont souvent des champs vides (genres, Wikipédia) : le code doit gérer l'absence avec get et des valeurs par défaut. Un seul appel pour plusieurs informations évite d'attendre pour rien.
+- **Question restante :** Comment compléter les genres manquants avec les tags de MusicBrainz ?
+
+### 2026-12-13 Étape B4 Modèles du site pour le nouveau format
+- **Ce que j'ai fait :** Adapté _artiste.html aux fiches Deezer tout en gardant l'affichage Last.fm des anciennes semaines. Un seul lien par plateforme, avec un nom lisible, et seulement pour une liste de plateformes connues.
+- **Pourquoi :** Le site doit afficher les deux formats. Une donnée externe peut contenir un service fermé (grooveshark) ou un lien douteux : on n'affiche que ce qu'on connaît.
+- **Commande ou code clé :** `{% if domaine in noms and domaine not in vus.domaines %}`
+- **Ce que j'ai appris :** Une clé absente est traitée comme fausse dans Jinja, ce qui permet de gérer deux formats. namespace garde une valeur d'un tour de boucle à l'autre. Une liste blanche est plus sûre qu'une liste noire.
+- **Question restante :** Comment afficher les crédits de sources en bas de chaque page ?

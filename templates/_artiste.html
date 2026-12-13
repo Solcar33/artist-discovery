@@ -1,19 +1,16 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ fiche.nom }} · Artist Discovery</title>
-  <link rel="stylesheet" href="../style.css">
-</head>
-<body>
 <article>
   <h2>{{ fiche.nom }}</h2>
   <p class="muted">Parce que tu écoutes : {{ fiche.favoris | join(", ") }}</p>
 
-  {% if fiche.lastfm %}
+  {% if fiche.deezer and fiche.deezer.fans %}
+  <p>{{ "{:,}".format(fiche.deezer.fans).replace(",", " ") }} fans sur Deezer</p>
+  {% elif fiche.lastfm %}
   <p>{{ "{:,}".format(fiche.lastfm.auditeurs).replace(",", " ") }} auditeurs · {{ "{:,}".format(fiche.lastfm.ecoutes).replace(",", " ") }} écoutes (Last.fm)</p>
-  <p>Genres : {{ fiche.lastfm.tags | join(", ") }}</p>
+  {% endif %}
+
+  {% set genres = fiche.genres or (fiche.lastfm.tags if fiche.lastfm else []) %}
+  {% if genres %}
+  <p>Genres : {{ genres | join(", ") }}</p>
   {% endif %}
 
   {% if fiche.wikipedia %}
@@ -28,15 +25,18 @@
   <p><a href="{{ fiche.album.url }}">{{ fiche.album.nom }}</a></p>
   {% endif %}
 
-  {% set ecoute = (fiche.liens["free streaming"] | default([])) + (fiche.liens["streaming"] | default([])) %}
-  {% if ecoute %}
+  {% set noms = {"open.spotify.com": "Spotify", "www.deezer.com": "Deezer", "music.apple.com": "Apple Music", "tidal.com": "Tidal", "music.amazon.com": "Amazon Music", "us.napster.com": "Napster", "music.youtube.com": "YouTube Music", "soundcloud.com": "SoundCloud"} %}  {% set deezer_url = [fiche.deezer.url] if fiche.deezer and fiche.deezer.url else [] %}
+  {% set ecoute = (deezer_url + (fiche.liens["free streaming"] | default([])) + (fiche.liens["streaming"] | default([]))) | unique | list %}
+    {% if ecoute %}
   <h3>Écouter</h3>
   <ul>
+    {% set vus = namespace(domaines=[]) %}
     {% for url in ecoute if url.startswith("http") %}
-    <li><a href="{{ url }}">{{ url.split("/")[2] }}</a></li>
+    {% set domaine = url.split("/")[2] %}
+    {% if domaine in noms and domaine not in vus.domaines %}    {% set vus.domaines = vus.domaines + [domaine] %}
+    <li><a href="{{ url }}">{{ noms.get(domaine, domaine) }}</a></li>
+    {% endif %}
     {% endfor %}
   </ul>
   {% endif %}
 </article>
-</body>
-</html>
