@@ -228,3 +228,10 @@
 - **Commande ou code clé :** `"--force" not in sys.argv`
 - **Ce que j'ai appris :** Un programme n'est reproductible que si toutes ses entrées le sont : un timeout change la liste. sys.argv donne les arguments de la ligne de commande. Un code de sortie 0 garde le workflow vert.
 - **Question restante :** Comment rendre la loste des candidats plus stable (reprise sur le timeout) ?
+
+### 2026-12-13 Étape 5.10 Crédits des sources
+- **Ce que j'ai fait :** Créé le fragment _pied.html (Deezer, MusicBrainz, Wikipédia CC BY-SA, Last.fm pour les anciennes semaines), inclus dans l'acceuil et les pages semaine, avec un style.
+- **Pourquoi :** Le texte de Wikipédia est sous licence CC BY-SA :  il faut citer la source et la licence. Les données des autres services méritent aussi une attribution.
+- **Commande ou code clé :** `{% include "_pied.html" %}`
+- **Ce que j'ai appris :** Une licence libre impose de citer l'origine. Un fragment inclus dans plusieurs pages évite de dupliquer du HTML. Les crédits doivent refléter ce qui est réellement utilisé.
+- **Question restante :** Comment ajouter un lien vers le flux RSS pour suivre le blog ?
