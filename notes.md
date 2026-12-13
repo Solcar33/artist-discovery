@@ -186,3 +186,4 @@
 - **À vérifier lundi 23 novembre après 8 h (Paris) :** le site affiche bien la semaine 2026-W48 après le commit du robot. Sinon, ajouter un déploiement explicite de Pages dans le workflow.
 - **Ensuite :** maintenance (versions des actions GitHub), crédits Wikipedia en bas des pages, puis phase 6 (IA) après le 7 décembre.
 - **Rappels :** un workflow vert ne prouve pas que le résultat est bon : toujours vérifier le contenu. Le profil est un instantané de mes écoutes (à ré-exporter tous les quelques mois). Branche `master`. Ne jamais coller de clé ou de profil dans un chat, une note ou un commit.
+- **Incident Last.fm (depuis le 2 décembre) :** l'API renvoie « Erreur 33 : Pro Required » pour artist.getinfo et artist.getsimilar, alors que le code 33 n'est pas dans la liste officielle des erreurs. Décision à prendre : payer Pro, migrer vers Deezer + MusicBrainz, ou pause. Le site reste en ligne (semaines 47 à 49) ; le workflow échoue sans rien écraser.

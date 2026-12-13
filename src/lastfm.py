@@ -7,6 +7,8 @@ load_dotenv()
 
 API_KEY = os.getenv("LASTFM_API_KEY")
 BASE_URL = "https://ws.audioscrobbler.com/2.0/"
+HEADERS = {"User-Agent": "artist-discovery/0.1 (projet d'apprentissage)"}
+
 
 def _appeler(methode, **params):
     """Appelle l'API Last.fm et renvoie le JSON décodé."""
@@ -14,13 +16,18 @@ def _appeler(methode, **params):
         raise RuntimeError("LASTFM_API_KEY introuvable : vérifie le fichier .env")
 
     params = {"method": methode, "api_key": API_KEY, "format": "json", **params}
-    reponse = requests.get(BASE_URL, params=params, timeout=10)
-    if reponse.status_code != 200:
-        raise RuntimeError(f"Last.fm a répondu avec le code {reponse.status_code}")
-
-    data = reponse.json()
+    reponse = requests.get(BASE_URL, params=params, headers=HEADERS, timeout=10)
+    try:
+        data = reponse.json()
+    except ValueError:
+        data = {}
     if "error" in data:
-        raise RuntimeError(f"Erreur Last.fm {data['error']} : {data['message']}")
+        raise RuntimeError(f"Erreur Last.fm {data['error']} : {data.get('message', '')}")
+    if reponse.status_code != 200:
+        type_contenu = reponse.headers.get("Content-Type", "inconnu")
+        raise RuntimeError(
+            f"Last.fm a répondu avec le code {reponse.status_code} ({type_contenu})"
+        )
     return data
 
 
