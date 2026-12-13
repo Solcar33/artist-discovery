@@ -179,9 +179,6 @@
 - **Ce que j'ai appris :** Chaque commit contient l'adresse e-mail de son auteur, visible dans un dépôt public. Les chemins relatifs permettent au site de fonctionner dans un sous-dossier. Un guillemet non fermé laisse le terminal en attente (prompt >) Un push de robot ne déclenche pas toujours Pages.
 - **Question restante :** Le site se met-il à jour tout seul après le commit du robot ?
 
-## Reprise
-
-- **État :** phases 0 à 5.7 terminées. Le site est en ligne (https://solcar33.github.io/artist-discovery/). Un workflow GitHub Actions génère trois artistes chaque lundi à 6 h 17 UTC à partir d'un profil stocké dans deux secrets (LASTFM_API_KEY, SPOTIFY_PROFILE_B64). Le README est écrit. Les commits utilisent l'adresse noreply.
 - **Prochaine étape : 5.8**, l'annonce hebdomadaire par une issue GitHub (src/announce.py, étape ajoutée à .github/workflows/weekly.yml, test en lancement manuel avec la case « annoncer »).
 - **À vérifier lundi 23 novembre après 8 h (Paris) :** le site affiche bien la semaine 2026-W48 après le commit du robot. Sinon, ajouter un déploiement explicite de Pages dans le workflow.
 - **Ensuite :** maintenance (versions des actions GitHub), crédits Wikipedia en bas des pages, puis phase 6 (IA) après le 7 décembre.
@@ -235,3 +232,15 @@
 - **Commande ou code clé :** `{% include "_pied.html" %}`
 - **Ce que j'ai appris :** Une licence libre impose de citer l'origine. Un fragment inclus dans plusieurs pages évite de dupliquer du HTML. Les crédits doivent refléter ce qui est réellement utilisé.
 - **Question restante :** Comment ajouter un lien vers le flux RSS pour suivre le blog ?
+## Reprise
+
+- **État :** projet terminé et automatisé. Le site (https://solcar33.github.io/artist-discovery/) est mis à jour chaque lundi à 6 h 17 UTC par un workflow GitHub Actions, qui utilise Deezer, MusicBrainz et Wikipedia (plus aucune clé API). Seul secret : SPOTIFY_PROFILE_B64. Une issue GitHub m'annonce les nouveaux artistes. Les semaines 47 à 49 gardent le format Last.fm (API devenue réservée aux abonnés Pro).
+- **À vérifier :** lundi 14 décembre (semaine 51), premier lancement 100 % automatique : site mis à jour, issue créée, e-mail reçu.
+- **Idées pour la suite :** phase 6 (IA : présentation et « pourquoi cet artiste »), mise à jour des versions des actions GitHub (avertissement Node.js), reprise automatique en cas de timeout Deezer, tags MusicBrainz quand il n'y a pas de genre, premiers tests automatiques, rafraîchir le profil d'écoute tous les quelques mois.
+- **Rappels :** un workflow vert ne prouve pas que le résultat est bon : toujours vérifier le contenu. Branche `master`, adresse de commit noreply. Ne jamais coller un secret dans un chat, une note ou un commit.
+### 2026-12-13 Étape 5.11 README.md, Reprise et nettoyage de Last.fm
+- **Ce que j'ai fait :** Réécrit le README (Deezer et MusicBrainz, un seul secretn limites connues, historique), mis à jour la section Reprise et supprimé le secret Last.fm.
+- **Pourquoi :** Le README est la vitrine du projet : il doit être exact. Supprimer un secret inutile réduit ce qu'il faut protéger.
+- **Commande ou code clé :** `Settings > Secrets and variables > action`
+- **Ce que j'ai appris :** Une documentation se met à jour quand le code change. Un secret qui ne sert plus se supprime. Un changement d'API externe peut obliger à adapter un projet.
+- **Question restante :** Comment ajouter l'IA pour rédiger les présentations ?
