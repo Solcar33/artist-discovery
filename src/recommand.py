@@ -1,13 +1,14 @@
 import random
-import time
 from collections import defaultdict
 from datetime import date
 
-from profil import get_profile
-from lastfm import get_similar_artists
+import requests
 
-# Alias de groupes déjà connus, en attendant MusicBrainz (en minuscules)
-A_IGNORER = {"bob marley", "dub incorporation"}
+from deezer import get_related_artists, search_artist
+from profil import get_profile
+
+# Alias de groupes déjà connus (en minuscules), en attendant mieux
+A_IGNORER = {"bob marley", "dub incorporation", "koяn"}
 
 
 def get_candidates(nb_favoris=50, nb_similaires=20):
@@ -20,31 +21,25 @@ def get_candidates(nb_favoris=50, nb_similaires=20):
 
     for nom, nb in profil["top"][:nb_favoris]:
         try:
-            similaires = get_similar_artists(nom, nb_similaires)
-        except RuntimeError as erreur:
+            favori = search_artist(nom)
+            if favori is None:
+                print(f"Ignoré : {nom} (introuvable sur Deezer)")
+                continue
+            associes = get_related_artists(favori["id"], nb_similaires)
+        except (RuntimeError, requests.RequestException) as erreur:
             print(f"Ignoré : {nom} ({erreur})")
             continue
 
-        for similaire in similaires:
-            candidat = similaire["name"]
+        total = len(associes)
+        for rang, associe in enumerate(associes):
+            candidat = associe["name"]
             if candidat.lower() in connus:
                 continue
-            scores[candidat] += float(similaire["match"]) * nb
+            scores[candidat] += (total - rang) / total * nb
             liens[candidat].append(nom)
-
-        time.sleep(0.25)
 
     classement = sorted(scores.items(), key=lambda x: x[1], reverse=True)
     return [(candidat, score, liens[candidat]) for candidat, score in classement]
-
-
-def pick_artist_of_the_week(candidats, pool=30, exclus=()):
-    """Tire un artiste parmi les `pool` meilleurs candidats non exclus.
-    Le tirage dépend de la semaine : relancer donne le même résultat."""
-    disponibles = [c for c in candidats if c[0].lower() not in exclus]
-    annee, semaine, _ = date.today().isocalendar()
-    hasard = random.Random(f"{annee}-W{semaine}")
-    return hasard.choice(disponibles[:pool])
 
 
 def pick_artists_of_the_week(candidats, nb=3, pool=30, exclus=()):
