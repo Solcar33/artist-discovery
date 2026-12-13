@@ -3,6 +3,7 @@ from datetime import date
 from pathlib import Path
 
 import requests
+import sys
 
 from deezer import get_top_album, search_artist
 from musicbrainz import find_artist, get_artist_details
@@ -87,6 +88,11 @@ def save_week(semaine):
 
 
 if __name__ == "__main__":
+    chemin_semaine = CONTENT_DIR / _fichier_semaine()
+    if chemin_semaine.exists() and "--force" not in sys.argv:
+        print(f"{chemin_semaine} existe déjà : rien à faire (--force pour régénérer).")
+        raise SystemExit(0)
+    
     candidats = get_candidates()
     choisis = pick_artists_of_the_week(candidats, exclus=get_past_artists())
     if not choisis:

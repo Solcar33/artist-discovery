@@ -214,3 +214,17 @@
 - **Commande ou code clé :** `{% if domaine in noms and domaine not in vus.domaines %}`
 - **Ce que j'ai appris :** Une clé absente est traitée comme fausse dans Jinja, ce qui permet de gérer deux formats. namespace garde une valeur d'un tour de boucle à l'autre. Une liste blanche est plus sûre qu'une liste noire.
 - **Question restante :** Comment afficher les crédits de sources en bas de chaque page ?
+
+### 2026-12-13 Étape 5.8 Annonce hebdomadaire par une issue GitHub
+- **Ce que j'ai fait :** Créé announce.py et ajouté au workflow une étape qui crée une issue avec gh, quand le robot commite ou sur demande manuelle.
+- **Pourquoi :** Etre prévenu chaque lundi sans serveur ni mot de passe de messagerie. La mention @ garantit la notification.
+- **Commande ou code clé :** `echo "committed=true" >>"$GITHUB_OUTPUT"`
+- **Ce que j'ai appris :** Une étape expose ine valeur de sortie que la suivante teste avec if. permissions donne au workflow le minimum de droits. gh issue crée une issue depuis un wiorkflow.
+- **Question restante :** Comment recevoir une notification sur mon téléphone ?
+
+### 2026-12-13 Étape 5.9 Ne pas régénérer une semaine publiée
+- **Ce que j'ai fait :** Ajouté à fiche.py un test qui s'arre+ête si le fichier de la semaine existe, sauf avec l'option --force.
+- **Pourquoi :** Le robit avaut choisit d'autres artistes que mon test local: la graine fixe le mélange, mais pas la liste des candidats. Une semaine publiée doit rester figée.
+- **Commande ou code clé :** `"--force" not in sys.argv`
+- **Ce que j'ai appris :** Un programme n'est reproductible que si toutes ses entrées le sont : un timeout change la liste. sys.argv donne les arguments de la ligne de commande. Un code de sortie 0 garde le workflow vert.
+- **Question restante :** Comment rendre la loste des candidats plus stable (reprise sur le timeout) ?
