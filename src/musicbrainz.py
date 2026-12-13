@@ -41,6 +41,19 @@ def get_artist_links(mbid):
     return liens
 
 
+def get_artist_details(mbid):
+    """Renvoie les liens (par type) et les genres d'un artiste, en un seul appel."""
+    data = _appeler(f"artist/{mbid}", inc="url-rels genres")
+    liens = {}
+    for relation in data.get("relations", []):
+        if "url" in relation:
+            liens.setdefault(relation["type"], []).append(relation["url"]["resource"])
+    genres_tries = sorted(
+        data.get("genres", []), key=lambda g: g.get("count", 0), reverse=True
+    )
+    return {"liens": liens, "genres": [g["name"] for g in genres_tries]}
+
+
 if __name__ == "__main__":
     artiste = find_artist("Althea & Donna")
     print (artiste["name"], artiste["score"], artiste["id"])

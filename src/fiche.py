@@ -4,8 +4,8 @@ from pathlib import Path
 
 import requests
 
-from lastfm import get_artist_info, get_top_album
-from musicbrainz import find_artist, get_artist_links
+from deezer import get_top_album, search_artist
+from musicbrainz import find_artist, get_artist_details
 from recommand import get_candidates, pick_artists_of_the_week
 from wikipedia import get_wikipedia_summary
 
@@ -16,34 +16,31 @@ def _essayer(source, fonction, *args):
     """Appelle 'fonction'. Si la source est en panne, renvoie None au lieu de planter."""
     try:
         return fonction(*args)
-    except RuntimeError as erreur:  # nos propres messages : sans clés
+    except RuntimeError as erreur:  # nos propres messages
         print(f"{source} indisponible : {erreur}")
     except requests.RequestException as erreur:
-        # on affiche que le type : le détail contient l'URL, donc la clé Last.fm
         print(f"{source} indisponible : {type(erreur).__name__}")
     return None
 
 
 def build_fiche(nom, favoris):
     """Assemble la fiche d'un artiste à partir de toutes les sources."""
-    fiche = {"nom": nom, "favoris": favoris}
+    fiche = {"nom": nom, "favoris": favoris, "deezer": None, "album": None}
 
-    info = _essayer("Last.fm", get_artist_info, nom)
-    fiche["lastfm"] = info
-    fiche["album"] = _essayer("Last.fm (album)", get_top_album, nom)
+    artiste = _essayer("Deezer", search_artist, nom)
+    if artiste:
+        fiche["deezer"] = {"fans": artiste.get("nb_fan"), "url": artiste.get("link")}
+        fiche["album"] = _essayer("Deezer (album)", get_top_album, artiste["id"])
 
-    mbid = info["mbid"] if info else ""
-    if not mbid:
-        trouve = _essayer("MusicBrainz (recherche)", find_artist, nom)
-        if trouve and trouve["score"] >= 90:
-            mbid = trouve["id"]
+    mbid = ""
+    trouve = _essayer("MusicBrainz (recherche)", find_artist, nom)
+    if trouve and trouve["score"] >= 90:
+        mbid = trouve["id"]
 
-    liens = (
-        _essayer("MusicBrainz (liens)", get_artist_links, mbid)
-        if mbid
-        else None
-    )
-    fiche["liens"] = liens or {}
+    details = _essayer("MusicBrainz (détails)", get_artist_details, mbid) if mbid else None
+    details = details or {}
+    fiche["liens"] = details.get("liens", {})
+    fiche["genres"] = details.get("genres", [])
 
     fiche["wikipedia"] = None
     if fiche["liens"].get("wikidata"):
@@ -93,7 +90,7 @@ if __name__ == "__main__":
     candidats = get_candidates()
     choisis = pick_artists_of_the_week(candidats, exclus=get_past_artists())
     if not choisis:
-        raise SystemExit("Aucune découverte générée : vérifie les secrets et les sources")
+        raise SystemExit("Aucune découverte générée : vérifie les sources")
     fiches = [build_fiche(nom, favoris) for nom, score, favoris in choisis]
     semaine = {
         "semaine": _id_semaine(),
