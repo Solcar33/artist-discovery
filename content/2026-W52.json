@@ -1,0 +1,279 @@
+{
+  "semaine": "2026-W52",
+  "date": "2026-12-21",
+  "decouvertes": [
+    {
+      "nom": "Dreadsquad",
+      "favoris": [
+        "Flox",
+        "Dub FX"
+      ],
+      "deezer": {
+        "fans": 11565,
+        "url": "https://www.deezer.com/artist/469057"
+      },
+      "album": {
+        "nom": "The Riddim Machine",
+        "url": "https://www.deezer.com/album/8489945",
+        "fans": 1440
+      },
+      "liens": {},
+      "genres": [],
+      "wikipedia": null
+    },
+    {
+      "nom": "Barry White",
+      "favoris": [
+        "Michael Jackson",
+        "Stevie Wonder"
+      ],
+      "deezer": {
+        "fans": 1147081,
+        "url": "https://www.deezer.com/artist/34"
+      },
+      "album": {
+        "nom": "The Ultimate Collection",
+        "url": "https://www.deezer.com/album/70480312",
+        "fans": 18181
+      },
+      "liens": {
+        "allmusic": [
+          "https://www.allmusic.com/artist/mn0000149044"
+        ],
+        "BBC Music page": [
+          "https://www.bbc.co.uk/music/artists/b904d624-9e05-4398-8f4f-88fbcf022f79"
+        ],
+        "discogs": [
+          "https://www.discogs.com/artist/18978"
+        ],
+        "free streaming": [
+          "https://open.spotify.com/artist/3rfgbfpPSfXY40lzRK7Syt",
+          "https://www.deezer.com/artist/12668741",
+          "https://www.deezer.com/artist/34"
+        ],
+        "image": [
+          "https://commons.wikimedia.org/wiki/File:Grand_Gala_du_Disque_Populaire_1974_-_Barry_White_927-0099.jpg"
+        ],
+        "IMDb": [
+          "https://www.imdb.com/name/nm0924489/"
+        ],
+        "last.fm": [
+          "https://www.last.fm/music/Barry+White"
+        ],
+        "lyrics": [
+          "http://muzikum.eu/en/122-3776/barry-white/lyrics.html"
+        ],
+        "myspace": [
+          "https://myspace.com/barrywhitemusic"
+        ],
+        "official homepage": [
+          "http://www.barrywhite.us/"
+        ],
+        "other databases": [
+          "http://id.loc.gov/authorities/names/n91080414",
+          "http://musicmoz.org/Bands_and_Artists/W/White,_Barry/",
+          "https://catalogue.bnf.fr/ark:/12148/cb139011239",
+          "https://d-nb.info/gnd/121670295",
+          "https://ibdb.com/person.php?id=108245",
+          "https://imvdb.com/n/barry-white",
+          "https://nla.gov.au/nla.party-1455867",
+          "https://rateyourmusic.com/artist/barry_white",
+          "https://www.worldcat.org/identities/lccn-n91080414"
+        ],
+        "purchase for download": [
+          "https://mora.jp/artist/4959/",
+          "https://open.qobuz.com/artist/25042",
+          "https://www.qobuz.com/de-de/interpreter/-/25042"
+        ],
+        "secondhandsongs": [
+          "https://secondhandsongs.com/artist/2338"
+        ],
+        "social network": [
+          "https://www.facebook.com/BarryWhite"
+        ],
+        "songkick": [
+          "https://www.songkick.com/artists/464117"
+        ],
+        "streaming": [
+          "https://music.apple.com/gb/artist/129233",
+          "https://music.apple.com/us/artist/129233",
+          "https://open.qobuz.com/artist/25042",
+          "https://tidal.com/artist/5117",
+          "https://www.qobuz.com/de-de/interpreter/-/25042"
+        ],
+        "VIAF": [
+          "http://viaf.org/viaf/17409320"
+        ],
+        "wikidata": [
+          "https://www.wikidata.org/wiki/Q213647"
+        ],
+        "youtube": [
+          "https://www.youtube.com/user/BarryWhiteVEVO"
+        ]
+      },
+      "genres": [
+        "soul",
+        "disco",
+        "funk",
+        "smooth soul",
+        "easy listening",
+        "pop",
+        "pop soul",
+        "quiet storm",
+        "r&b"
+      ],
+      "wikipedia": {
+        "texte": "Barry Eugene Carter, dit Barry White, né le 12 septembre 1944 à Galveston (Texas) et mort le 4 juillet 2003 à Los Angeles (Californie), est un chanteur, compositeur et producteur américain de rhythm and blues et de soul.",
+        "url": "https://fr.wikipedia.org/wiki/Barry_White",
+        "langue": "fr"
+      }
+    },
+    {
+      "nom": "Roger Waters",
+      "favoris": [
+        "Pink Floyd",
+        "Dire Straits"
+      ],
+      "deezer": {
+        "fans": 503592,
+        "url": "https://www.deezer.com/artist/10597"
+      },
+      "album": {
+        "nom": "Is This The Life We Really Want?",
+        "url": "https://www.deezer.com/album/42140191",
+        "fans": 27055
+      },
+      "liens": {
+        "allmusic": [
+          "https://www.allmusic.com/artist/mn0000254556"
+        ],
+        "bandcamp": [
+          "https://rogerwaters.bandcamp.com/"
+        ],
+        "bandsintown": [
+          "https://www.bandsintown.com/a/3742"
+        ],
+        "BBC Music page": [
+          "https://www.bbc.co.uk/music/artists/0f50beab-d77d-4f0f-ac26-0b87d3e9b11b"
+        ],
+        "discography page": [
+          "https://web.archive.org/web/19961222054550/http://reality.sgi.com/relph/music/waters.roger/"
+        ],
+        "discogs": [
+          "https://www.discogs.com/artist/110862"
+        ],
+        "fanpage": [
+          "https://web.archive.org/web/19981202010341/http://www.ingsoc.com/waters/",
+          "https://web.archive.org/web/19990117070048/http://www.tiac.net/users/mdjjk/hp/rwaters.htm",
+          "https://web.archive.org/web/19990221112518/http://grace.carrick.pps.pgh.pa.us/~serbicki/FLOYD.HTM",
+          "http://www.pinkfloydfan.net/forums/roger-waters-forums.14/"
+        ],
+        "free streaming": [
+          "https://open.spotify.com/artist/40DqL6Tv84cKT2pH2NMs9r",
+          "https://www.deezer.com/artist/10597",
+          "https://www.deezer.com/artist/394980101",
+          "http://www.pandora.com/roger-waters"
+        ],
+        "image": [
+          "https://commons.wikimedia.org/wiki/File:Roger_Waters_18_May_2008_London_O2_Arena.jpg"
+        ],
+        "IMDb": [
+          "https://www.imdb.com/name/nm0914166/"
+        ],
+        "last.fm": [
+          "https://www.last.fm/music/Roger+Waters"
+        ],
+        "lyrics": [
+          "https://genius.com/artists/Roger-waters",
+          "https://muzikum.eu/en/roger-waters/lyrics"
+        ],
+        "official homepage": [
+          "https://rogerwaters.com/",
+          "http://www.roger-waters.com/"
+        ],
+        "other databases": [
+          "http://id.loc.gov/authorities/names/n83026797",
+          "https://catalogue.bnf.fr/ark:/12148/cb13901028r",
+          "https://d-nb.info/gnd/121819671",
+          "https://ibdb.com/person.php?id=84130",
+          "https://id.oclc.org/worldcat/entity/E39PBJjd8BJt9Mj3RpcP8GRR8C",
+          "https://imvdb.com/n/roger-waters",
+          "https://nla.gov.au/nla.party-1581314",
+          "https://openlibrary.org/works/OL1212085A",
+          "https://rateyourmusic.com/artist/roger-waters",
+          "https://www.45cat.com/artist/roger-waters",
+          "https://www.musik-sammler.de/artist/roger-waters/",
+          "https://www.progarchives.com/artist.asp?id=1016",
+          "https://www.spirit-of-rock.com/en/band/Roger_Waters",
+          "https://www.whosampled.com/Roger-Waters/",
+          "https://www.worldcat.org/identities/lccn-n83026797/"
+        ],
+        "purchase for download": [
+          "https://play.google.com/store/music/artist?id=Avd5oy5ctgruihhkbvgsknffq4y",
+          "https://itunes.apple.com/gb/artist/id542658",
+          "https://mora.jp/artist/184178/",
+          "https://music.apple.com/gb/artist/542658",
+          "https://open.qobuz.com/artist/81807",
+          "https://uk.7digital.com/artist/roger-waters",
+          "https://www.qobuz.com/us-en/interpreter/roger-waters/81807"
+        ],
+        "secondhandsongs": [
+          "https://secondhandsongs.com/artist/3397"
+        ],
+        "setlistfm": [
+          "https://www.setlist.fm/setlists/roger-waters-6bd6ba16.html"
+        ],
+        "social network": [
+          "https://plus.google.com/107566038739056883908",
+          "https://bsky.app/profile/rogerwaters.bsky.social",
+          "https://twitter.com/rogerwaters",
+          "https://www.facebook.com/rogerwaters",
+          "https://www.instagram.com/rogerwaters/",
+          "https://www.threads.com/@rogerwaters",
+          "https://www.tiktok.com/@rogerwaters"
+        ],
+        "songkick": [
+          "https://www.songkick.com/artists/278888"
+        ],
+        "streaming": [
+          "https://music.apple.com/gb/artist/542658",
+          "https://open.qobuz.com/artist/81807",
+          "https://tidal.com/artist/3865",
+          "https://www.qobuz.com/us-en/interpreter/roger-waters/81807"
+        ],
+        "vgmdb": [
+          "https://vgmdb.net/artist/23229"
+        ],
+        "VIAF": [
+          "http://viaf.org/viaf/84963801"
+        ],
+        "video channel": [
+          "https://vimeo.com/rogerwaters"
+        ],
+        "wikidata": [
+          "https://www.wikidata.org/wiki/Q180861"
+        ],
+        "youtube": [
+          "https://www.youtube.com/user/rogerwaterschannel"
+        ],
+        "youtube music": [
+          "https://music.youtube.com/channel/UCjL3Tr2bN7H6Ivx_dusK5XA"
+        ]
+      },
+      "genres": [
+        "progressive rock",
+        "rock",
+        "art rock",
+        "blues rock",
+        "crossover prog",
+        "folk rock",
+        "opera"
+      ],
+      "wikipedia": {
+        "texte": "Roger Waters /ˈɹɒd͡ʒə ˈwɔːtəz/, est un auteur-compositeur-interprète britannique né le 6 septembre 1943 à Great Bookham (Surrey). En 1965, il est un des fondateurs du groupe de rock Pink Floyd, dont il est au départ le bassiste, mais en devient après le départ du chanteur principal et compositeur Syd Barrett, en 1968, le parolier et l'un des chanteurs avec David Gilmour et Richard Wright, ainsi que le leader conceptuel du groupe.",
+        "url": "https://fr.wikipedia.org/wiki/Roger_Waters",
+        "langue": "fr"
+      }
+    }
+  ]
+}
