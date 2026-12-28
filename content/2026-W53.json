@@ -1,0 +1,56 @@
+{
+  "semaine": "2026-W53",
+  "date": "2026-12-28",
+  "decouvertes": [
+    {
+      "nom": "+44",
+      "favoris": [
+        "blink-182"
+      ],
+      "deezer": {
+        "fans": 19,
+        "url": "https://www.deezer.com/artist/434910861"
+      },
+      "album": null,
+      "liens": {},
+      "genres": [],
+      "wikipedia": null
+    },
+    {
+      "nom": "Morrissey",
+      "favoris": [
+        "R.E.M."
+      ],
+      "deezer": {
+        "fans": 268692,
+        "url": "https://www.deezer.com/artist/1305"
+      },
+      "album": {
+        "nom": "Your Arsenal (Definitive Master)",
+        "url": "https://www.deezer.com/album/7423235",
+        "fans": 6035
+      },
+      "liens": {},
+      "genres": [],
+      "wikipedia": null
+    },
+    {
+      "nom": "Black Tide",
+      "favoris": [
+        "Avenged Sevenfold"
+      ],
+      "deezer": {
+        "fans": 29335,
+        "url": "https://www.deezer.com/artist/74302"
+      },
+      "album": {
+        "nom": "Light From Above",
+        "url": "https://www.deezer.com/album/100177",
+        "fans": 1060
+      },
+      "liens": {},
+      "genres": [],
+      "wikipedia": null
+    }
+  ]
+}
